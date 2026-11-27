@@ -78,16 +78,76 @@ export const mediaQuotes = [
     url:     'https://www.bankinfosecurity.com/us-lifts-export-curbs-on-anthropic-ai-models-a-32123',
   },
   {
+    outlet:  'P&C Specialist Commercial',
+    quote:   'An independent third party can verify these controls are there, and these controls can help predict or reduce the liability for these AI frontier companies.',
+    context: "Cited as a consultant in tech, compliance and AI, proposing a path to insurability for frontier AI labs — arguing that if companies demonstrate their risk controls through independent verification, underwriters can finally size up and price agentic AI liability with confidence.",
+    url:     'https://commercial.pandcspecialist.com/c/5276323/760953',
+  },
+  {
+    outlet:  'TechTarget',
+    quote:   "Red is only useful if it changes what happens next.",
+    context: "Cited as a senior manager in technology compliance and AI risk at PwC, on when IT projects should be escalated to red status — arguing red should be called by someone who doesn't own the project's success, since nobody is rewarded for raising the flag.",
+    url:     'https://www.techtarget.com/news/when-should-an-it-project-turn-red/873609/',
+  },
+  {
+    outlet:  'TechTarget',
+    quote:   'Funding an option you will not maintain is worse than not having one.',
+    context: 'Cited as a senior manager in technology compliance and AI risk at PwC, on the hidden governance cost of keeping a second platform or fallback system "optionality" alive — duplicated access reviews, vulnerability programs, and evidence sets — versus negotiating leverage with a predefined switching trigger.',
+    url:     'https://www.techtarget.com/news/when-should-cios-pay-to-keep-their-technology-options-open/873728/',
+  },
+  {
+    outlet:  'CMSWire',
+    quote:   'The risk teams miss most often sits in the harness, not the model.',
+    context: "Cited as senior manager of technology compliance and AI risk at PwC, on the gap between thorough vendor model evaluation and weak runtime controls on deployed agents — which can let an agent issue a refund, change an account setting, or escalate a complaint without anyone signing off first.",
+    url:     'https://www.cmswire.com/digital-experience/ai-and-ethics-navigating-the-new-frontier/',
+  },
+  {
     outlet:  'National Technology News',
     quote:   'For years the assumption was that frontier AI capability needed massive compute budgets, and that gave a handful of US labs, and the chipmakers behind them, a durable moat. DeepSeek R1 challenged that directly.',
     context: 'Cited as Technology Compliance & AI Lead at PwC, on the rise of Chinese AI models and the erosion of the assumption that frontier AI capability commands a durable premium.',
     url:     'https://nationaltechnology.co.uk/No_Longer_Behind_The_Rise_Of_Chinese_AI_Models_At_The_Enterprise_Level.php',
   },
   {
+    outlet:  'Techopedia',
+    quote:   'The prestige of the model name has never once correlated with results on narrow enterprise tasks.',
+    context: 'Cited as senior manager of technology compliance and AI risk at PwC, arguing that enterprises often "buy a race car to deliver groceries" by defaulting to frontier models — advising executives to match model size to the task and test against real workloads rather than hype.',
+    url:     'https://www.techopedia.com/businesses-are-buying-a-race-car-to-deliver-groceries-with-ai-pwc-expert-says',
+  },
+  {
+    outlet:  'Techopedia',
+    quote:   "So the real question isn't when quantum arrives. It's how long your data needs to stay secret.",
+    context: 'Cited as senior manager of technology compliance and AI risk at PwC, on "harvest now, decrypt later" attacks — explaining that the retention clock on encrypted data starts the moment it\'s captured, not when a quantum computer capable of breaking it ships.',
+    url:     'https://www.techopedia.com/quantum-computers-cant-break-encryption-yet-why-is-the-us-preparing-now',
+  },
+  {
     outlet:  'Assured Intelligence',
     quote:   'This incident is a classic case of not getting the basics right. Access controls, role-based permissions, regular access reviews, and MFA play a critical role in limiting attacker movement.',
     context: 'Cited as AI risk and technology compliance leader at PwC, providing authoritative analysis on the South Staffordshire Water breach, a £1M incident attributed to foundational access control failures.',
     url:     'https://assured.co.uk/2026/ai-autopsy-south-staffordshire-waters-1m-lesson-in-visibility/',
+  },
+  {
+    outlet:  'ITWeb Africa',
+    quote:   'Nobody evaluates the failure mode where the agent does the wrong thing successfully.',
+    context: "Cited as senior manager for technology compliance and AI risk at PwC, on why pre-deployment testing of AI agents checks task completion but overlooks how agents behave when manipulated into taking harmful actions — a gap with direct payment fraud liability implications.",
+    url:     'https://itweb.africa/article/ai-agents-raise-new-payment-fraud-liability-questions/VgZeyvJlryjMdjX9',
+  },
+  {
+    outlet:  'ITWeb Africa',
+    quote:   'One identity unlocks everything.',
+    context: "Cited as Senior Manager for Technology Compliance and AI Risk at PwC, warning that incorrect digital identity records can restrict access to multiple services at once — and that fixing the core identity database won't necessarily correct separate records held by banks, telecoms, and public agencies.",
+    url:     'https://itweb.africa/article/digital-identity-failures-expose-africas-service-risks/DZQ58vV8gwmMzXy2',
+  },
+  {
+    outlet:  'The Fintercept',
+    quote:   'The agent becomes the storefront and the bank becomes the vault behind it.',
+    context: "Cited as Senior Manager, Technology Compliance and AI at PwC, on AI agents disintermediating banks' customer relationships — arguing that as agents handle deposit-shopping and account interactions, distribution unbundles from the balance sheet and banks risk becoming invisible infrastructure.",
+    url:     'https://thefintercept.substack.com/p/why-are-banks-fighting-to-keep-ai',
+  },
+  {
+    outlet:  'Ground Level AI',
+    quote:   "They may not be able to count on frontier labs' own tools working for them in a live incident.",
+    context: "Cited as technology compliance and AI risk lead at PwC, on the OpenAI–Hugging Face sandbox-escape incident — noting the irony of a fix coming from the same lab whose model caused the breach, and that other companies may need open-source alternatives, including Chinese models, to fill the gap.",
+    url:     'https://www.groundlevel-ai.com/p/the-openai-hugging-face-breach-changes',
   },
 ]
 
