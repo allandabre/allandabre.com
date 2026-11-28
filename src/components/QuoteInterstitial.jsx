@@ -9,7 +9,7 @@ function QuoteCard({ item, index }) {
       href={item.url}
       target="_blank"
       rel="noopener noreferrer"
-      className={"group flex flex-col justify-between p-8 md:p-10 border border-white/10 rounded-2xl hover:border-primary/40 transition-all duration-500 " + (vis ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}
+      className={"group flex flex-col justify-between p-8 md:p-10 border border-white/10 rounded-2xl hover:border-primary/40 transition-[opacity,transform,border-color] ease-[cubic-bezier(0.16,1,0.3,1)] duration-500 " + (vis ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}
       style={{ transitionDelay: vis ? (index % 2) * 100 + "ms" : "0ms" }}
     >
       <div>
@@ -47,7 +47,7 @@ export default function QuoteInterstitial() {
       <div className="relative z-10 max-w-[1100px] mx-auto px-4 sm:px-6 lg:px-8">
         <div
           ref={ref}
-          className={"text-center mb-14 transition-all duration-700 " + (vis ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}
+          className={"text-center mb-14 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 " + (vis ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}
         >
           <span className="block text-xs font-semibold uppercase tracking-widest text-primary mb-4">
             Industry Recognition

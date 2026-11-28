@@ -351,7 +351,7 @@ export default function SchrodingerSection() {
           <div className="flex-1 text-center lg:text-left">
             <span
               ref={headRef}
-              className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-5 transition-all duration-700 ${
+              className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-5 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
                 headVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
             >
@@ -360,7 +360,7 @@ export default function SchrodingerSection() {
 
             <div
               ref={bodyRef}
-              className={`mb-6 transition-all duration-700 delay-150 ${
+              className={`mb-6 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 delay-150 ${
                 bodyVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
             >
@@ -379,7 +379,7 @@ export default function SchrodingerSection() {
 
             <p
               ref={noteRef}
-              className={`text-sm text-white/30 leading-relaxed max-w-[400px] mx-auto lg:mx-0 transition-all duration-700 delay-300 ${
+              className={`text-sm text-white/30 leading-relaxed max-w-[400px] mx-auto lg:mx-0 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 delay-300 ${
                 noteVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
             >

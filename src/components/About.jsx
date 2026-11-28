@@ -19,7 +19,7 @@ export default function About() {
           <div>
             <span
               ref={labelRef}
-              className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-all duration-700 ${
+              className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
                 labelVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
             >
@@ -27,7 +27,7 @@ export default function About() {
             </span>
             <h2
               ref={titleRef}
-              className={`font-display text-[clamp(2.5rem,5vw,3.5rem)] font-bold leading-[1.1] tracking-tight text-text transition-all duration-700 mb-8 ${
+              className={`font-display text-[clamp(2.5rem,5vw,3.5rem)] font-bold leading-[1.1] tracking-tight text-text transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 mb-8 ${
                 titleVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
             >
@@ -39,7 +39,7 @@ export default function About() {
             {/* Certifications */}
             <div
               ref={certRef}
-              className={`space-y-3 transition-all duration-700 ${
+              className={`space-y-3 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
                 certVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
             >
@@ -60,7 +60,7 @@ export default function About() {
           {/* Right */}
           <div
             ref={text1Ref}
-            className={`transition-all duration-700 ${
+            className={`transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
               text1Vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >

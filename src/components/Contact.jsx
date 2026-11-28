@@ -44,7 +44,7 @@ export default function Contact() {
           {/* Left */}
           <div
             ref={leftRef}
-            className={`transition-all duration-700 ${
+            className={`transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
               leftVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
@@ -117,7 +117,7 @@ export default function Contact() {
           {/* Right - Form */}
           <div
             ref={rightRef}
-            className={`transition-all duration-700 ${
+            className={`transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
               rightVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
@@ -128,24 +128,24 @@ export default function Contact() {
               </div>
               <div className="flex flex-col gap-2">
                 <label className="text-xs font-semibold uppercase tracking-widest text-text-muted">Name</label>
-                <input name="name" type="text" placeholder="Your full name" required className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-all duration-200 placeholder:text-text-muted" />
+                <input name="name" type="text" placeholder="Your full name" required className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-[border-color,box-shadow] duration-200 placeholder:text-text-muted" />
               </div>
               <div className="flex flex-col gap-2">
                 <label className="text-xs font-semibold uppercase tracking-widest text-text-muted">Email</label>
-                <input name="email" type="email" placeholder="your@email.com" required className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-all duration-200 placeholder:text-text-muted" />
+                <input name="email" type="email" placeholder="your@email.com" required className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-[border-color,box-shadow] duration-200 placeholder:text-text-muted" />
               </div>
               <div className="flex flex-col gap-2">
                 <label className="text-xs font-semibold uppercase tracking-widest text-text-muted">Subject</label>
-                <input name="subject" type="text" placeholder="What's this about?" className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-all duration-200 placeholder:text-text-muted" />
+                <input name="subject" type="text" placeholder="What's this about?" className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-[border-color,box-shadow] duration-200 placeholder:text-text-muted" />
               </div>
               <div className="flex flex-col gap-2">
                 <label className="text-xs font-semibold uppercase tracking-widest text-text-muted">Message</label>
-                <textarea name="message" rows="5" placeholder="Tell me about your challenge..." required className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-all duration-200 placeholder:text-text-muted resize-y min-h-[120px]" />
+                <textarea name="message" rows="5" placeholder="Tell me about your challenge..." required className="w-full px-4 py-3.5 text-[15px] text-text bg-white border border-border-light rounded-lg outline-none focus:border-primary focus:ring-[3px] focus:ring-primary/10 transition-[border-color,box-shadow] duration-200 placeholder:text-text-muted resize-y min-h-[120px]" />
               </div>
               <button
                 type="submit"
                 disabled={status !== 'idle'}
-                className={`w-full flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-[15px] text-white transition-all duration-300 mt-2 ${
+                className={`w-full flex items-center justify-center gap-2 px-8 py-4 rounded-full font-semibold text-[15px] text-white transition-[background-color,transform,box-shadow] ease-[cubic-bezier(0.16,1,0.3,1)] duration-300 mt-2 ${
                   status === 'sent'
                     ? 'bg-success'
                     : 'bg-primary hover:bg-primary/90 hover:-translate-y-0.5 hover:shadow-lg'

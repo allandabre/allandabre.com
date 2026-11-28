@@ -93,7 +93,7 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,border-color,box-shadow,padding] duration-500 ${
           scrolled
             ? 'bg-surface/90 backdrop-blur-xl border-b border-border/50 py-3 shadow-[0_1px_3px_rgba(0,0,0,0.05),0_4px_12px_rgba(0,0,0,0.03)]'
             : 'bg-transparent py-5'
@@ -135,7 +135,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={(e) => handleClick(e, '#contact')}
-              className="px-5 py-2 bg-primary text-white text-sm font-semibold rounded-full hover:bg-primary-dark hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/20 transition-all duration-300"
+              className="px-5 py-2 bg-primary text-white text-sm font-semibold rounded-full hover:bg-primary-dark hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/20 transition-[background-color,transform,box-shadow] ease-[cubic-bezier(0.16,1,0.3,1)] duration-300"
             >
               Get in Touch
             </a>
@@ -149,9 +149,9 @@ export default function Navbar() {
             aria-controls="mobile-menu"
             className="md:hidden flex flex-col items-center justify-center gap-[5px] w-11 h-11 z-[1001]"
           >
-            <span className={`w-6 h-0.5 rounded transition-all duration-300 ${mobileOpen ? 'bg-white rotate-45 translate-y-[7px]' : scrolled ? 'bg-text' : 'bg-white'}`} />
-            <span className={`w-6 h-0.5 rounded transition-all duration-300 ${mobileOpen ? 'bg-white opacity-0' : scrolled ? 'bg-text' : 'bg-white'}`} />
-            <span className={`w-6 h-0.5 rounded transition-all duration-300 ${mobileOpen ? 'bg-white -rotate-45 -translate-y-[7px]' : scrolled ? 'bg-text' : 'bg-white'}`} />
+            <span className={`w-6 h-0.5 rounded transition-[transform,background-color] ease-[cubic-bezier(0.16,1,0.3,1)] duration-300 ${mobileOpen ? 'bg-white rotate-45 translate-y-[7px]' : scrolled ? 'bg-text' : 'bg-white'}`} />
+            <span className={`w-6 h-0.5 rounded transition-[opacity,background-color] duration-300 ${mobileOpen ? 'bg-white opacity-0' : scrolled ? 'bg-text' : 'bg-white'}`} />
+            <span className={`w-6 h-0.5 rounded transition-[transform,background-color] ease-[cubic-bezier(0.16,1,0.3,1)] duration-300 ${mobileOpen ? 'bg-white -rotate-45 -translate-y-[7px]' : scrolled ? 'bg-text' : 'bg-white'}`} />
           </button>
         </div>
       </nav>
@@ -182,7 +182,7 @@ export default function Navbar() {
               href={link.href}
               onClick={(e) => handleClick(e, link.href, link.isPage)}
               aria-current={isLinkActive(link) ? 'true' : undefined}
-              className={`font-display text-3xl font-semibold text-white hover:text-primary transition-all duration-400 ${
+              className={`font-display text-3xl font-semibold text-white hover:text-primary transition-[opacity,transform,color] ease-[cubic-bezier(0.16,1,0.3,1)] duration-400 ${
                 mobileOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'
               }`}
               style={{ transitionDelay: mobileOpen ? `${100 + i * 50}ms` : '0ms' }}

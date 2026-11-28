@@ -33,7 +33,7 @@ function BackToTop({ show }) {
     <button
       onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       aria-label="Back to top"
-      className={`fixed bottom-8 right-8 z-50 w-12 h-12 flex items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/25 hover:bg-primary-dark hover:scale-110 hover:-translate-y-0.5 transition-all duration-300 ${
+      className={`fixed bottom-8 right-8 z-50 w-12 h-12 flex items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/25 hover:bg-primary-dark hover:scale-110 hover:-translate-y-0.5 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-300 ${
         show ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'
       }`}
     >

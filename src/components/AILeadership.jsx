@@ -46,7 +46,7 @@ function AICard({ product, index }) {
   return (
     <div
       ref={ref}
-      className={`bg-white rounded-2xl border border-border-light hover:border-primary/30 hover-card transition-all duration-700 flex flex-col ${
+      className={`bg-white rounded-2xl border border-border-light hover:border-primary/30 hover-card transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 flex flex-col ${
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       }`}
       style={{ transitionDelay: `${index * 120}ms` }}
@@ -109,7 +109,7 @@ export default function AILeadership() {
 
         <span
           ref={labelRef}
-          className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-all duration-700 ${
+          className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
             labelVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
@@ -117,7 +117,7 @@ export default function AILeadership() {
         </span>
         <h2
           ref={titleRef}
-          className={`font-display text-[clamp(2.5rem,5vw,3.5rem)] font-bold leading-[1.1] tracking-tight mb-6 text-text transition-all duration-700 ${
+          className={`font-display text-[clamp(2.5rem,5vw,3.5rem)] font-bold leading-[1.1] tracking-tight mb-6 text-text transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
             titleVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
@@ -127,7 +127,7 @@ export default function AILeadership() {
 
         <div
           ref={introRef}
-          className={`transition-all duration-700 ${introVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+          className={`transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${introVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
         >
           <p className="text-lg text-text-secondary max-w-[700px] leading-relaxed mb-4">
             Every tool listed here is <strong className="text-text font-semibold">live in production</strong>: original solutions to problems the compliance industry had not yet addressed with AI. These run on real client engagements, replacing weeks of manual work with structured, audit-ready output.
@@ -140,7 +140,7 @@ export default function AILeadership() {
         {/* Tech stack */}
         <div ref={stackRef} className="flex flex-wrap gap-3 mb-14">
           <span
-            className={`text-xs font-semibold uppercase tracking-widest text-text-muted self-center mr-2 transition-all duration-500 ${
+            className={`text-xs font-semibold uppercase tracking-widest text-text-muted self-center mr-2 transition-opacity ease-[cubic-bezier(0.16,1,0.3,1)] duration-500 ${
               stackVis ? 'opacity-100' : 'opacity-0'
             }`}
           >
@@ -149,7 +149,7 @@ export default function AILeadership() {
           {techStack.map((t, i) => (
             <div
               key={t.name}
-              className={`flex items-center gap-2 px-4 py-2 bg-white border border-border-light rounded-full hover:border-primary/30 hover-pop transition-all duration-500 ${
+              className={`flex items-center gap-2 px-4 py-2 bg-white border border-border-light rounded-full hover:border-primary/30 hover-pop transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-500 ${
                 stackVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
               }`}
               style={{ transitionDelay: stackVis ? `${i * 60}ms` : '0ms' }}

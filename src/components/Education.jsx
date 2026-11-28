@@ -27,7 +27,7 @@ function EduCard({ degree, index }) {
   return (
     <div
       ref={ref}
-      className={`bg-white rounded-2xl overflow-hidden border border-border-light hover:border-primary/30 hover-card transition-all duration-700 ${
+      className={`bg-white rounded-2xl overflow-hidden border border-border-light hover:border-primary/30 hover-card transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       }`}
       style={{ transitionDelay: `${index * 150}ms` }}
@@ -71,7 +71,7 @@ export default function Education() {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <span
           ref={labelRef}
-          className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-all duration-700 ${
+          className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
             labelVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
@@ -79,7 +79,7 @@ export default function Education() {
         </span>
         <h2
           ref={titleRef}
-          className={`font-display text-[clamp(2.5rem,5vw,3.5rem)] font-bold leading-[1.1] tracking-tight mb-4 text-text transition-all duration-700 ${
+          className={`font-display text-[clamp(2.5rem,5vw,3.5rem)] font-bold leading-[1.1] tracking-tight mb-4 text-text transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${
             titleVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
@@ -87,7 +87,7 @@ export default function Education() {
           foundations.
         </h2>
         <p
-          className={`text-lg text-text-secondary max-w-[600px] leading-relaxed mb-12 transition-all duration-700 delay-100 ${
+          className={`text-lg text-text-secondary max-w-[600px] leading-relaxed mb-12 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 delay-100 ${
             titleVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >

@@ -4,7 +4,7 @@ import { featuredOutlets, publications, judgingRoles, speakingEngagements } from
 function OutletBar() {
   const [ref, vis] = useScrollReveal()
   return (
-    <div ref={ref} className={`flex flex-wrap justify-center gap-x-8 gap-y-3 mb-16 transition-all duration-700 ${vis ? 'opacity-100' : 'opacity-0'}`}>
+    <div ref={ref} className={`flex flex-wrap justify-center gap-x-8 gap-y-3 mb-16 transition-opacity ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${vis ? 'opacity-100' : 'opacity-0'}`}>
       {featuredOutlets.map((o) => (
         <div key={o.name} className="flex flex-col items-center gap-1">
           <span className="font-display text-base font-bold text-text tracking-tight">{o.name}</span>
@@ -23,10 +23,10 @@ function PublicationCard({ pub, index }) {
       href={pub.url}
       target="_blank"
       rel="noopener noreferrer"
-      className={`group flex flex-col bg-white rounded-2xl border border-border-light hover:border-primary/30 hover-card p-6 transition-all duration-700 ${vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+      className={`group flex flex-col bg-white rounded-2xl border border-border-light hover:border-primary/30 hover-card p-6 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
       style={{ transitionDelay: `${(index % 2) * 100}ms` }}
     >
-      <div className="h-0.5 w-8 bg-primary rounded-full mb-4 group-hover:w-full transition-all duration-500" />
+      <div className="h-0.5 w-8 bg-primary rounded-full mb-4 group-hover:w-full transition-[width] duration-500" />
       <div className="flex items-center justify-between mb-3">
         <span className="text-[11px] font-bold uppercase tracking-widest text-primary">{pub.outlet}</span>
         <span className="text-[11px] text-text-muted">{pub.date}</span>
@@ -52,7 +52,7 @@ function SpeakingCard({ engagement }) {
       href={engagement.url}
       target="_blank"
       rel="noopener noreferrer"
-      className={`group flex flex-col bg-dark rounded-2xl p-6 md:p-8 hover:border-primary/30 border border-white/5 hover:border-primary/30 transition-all duration-700 ${vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+      className={`group flex flex-col bg-dark rounded-2xl p-6 md:p-8 hover:border-primary/30 border border-white/5 hover:border-primary/30 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
     >
       <div className="flex items-start justify-between gap-4 mb-4">
         <div>
@@ -73,7 +73,7 @@ function JudgingCard({ role }) {
   return (
     <div
       ref={ref}
-      className={`bg-dark rounded-2xl p-6 md:p-8 transition-all duration-700 ${vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+      className={`bg-dark rounded-2xl p-6 md:p-8 transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
     >
       <div className="flex items-start justify-between gap-4 mb-4">
         <div>
@@ -97,10 +97,10 @@ export default function Recognition() {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className="text-center mb-14">
-          <span ref={labelRef} className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-all duration-700 ${labelVis ? 'opacity-100' : 'opacity-0'}`}>
+          <span ref={labelRef} className={`block text-xs font-semibold uppercase tracking-widest text-primary mb-4 transition-opacity ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${labelVis ? 'opacity-100' : 'opacity-0'}`}>
             Industry Recognition
           </span>
-          <h2 ref={titleRef} className={`font-display text-[clamp(2rem,4vw,3rem)] font-bold tracking-tight text-text transition-all duration-700 ${titleVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+          <h2 ref={titleRef} className={`font-display text-[clamp(2rem,4vw,3rem)] font-bold tracking-tight text-text transition-[opacity,transform] ease-[cubic-bezier(0.16,1,0.3,1)] duration-700 ${titleVis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
             Published, cited &amp; invited
           </h2>
         </div>

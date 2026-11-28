@@ -51,7 +51,7 @@ export default function Footer() {
                 href="https://www.linkedin.com/in/allandabre/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-11 h-11 flex items-center justify-center rounded-lg bg-white/5 border border-white/10 text-white/40 hover:text-primary hover:border-primary/30 hover:bg-white/10 transition-all duration-300"
+                className="w-11 h-11 flex items-center justify-center rounded-lg bg-white/5 border border-white/10 text-white/40 hover:text-primary hover:border-primary/30 hover:bg-white/10 transition-[color,border-color,background-color] duration-300"
                 aria-label="LinkedIn"
               >
                 <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
@@ -60,7 +60,7 @@ export default function Footer() {
               </a>
               <button
                 onClick={() => openMailto(`mailto:${email}`)}
-                className="w-11 h-11 flex items-center justify-center rounded-lg bg-white/5 border border-white/10 text-white/40 hover:text-primary hover:border-primary/30 hover:bg-white/10 transition-all duration-300"
+                className="w-11 h-11 flex items-center justify-center rounded-lg bg-white/5 border border-white/10 text-white/40 hover:text-primary hover:border-primary/30 hover:bg-white/10 transition-[color,border-color,background-color] duration-300"
                 aria-label="Email"
               >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-4 h-4">
