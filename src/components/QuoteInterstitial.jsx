@@ -10,7 +10,7 @@ function QuoteCard({ item, index }) {
       target="_blank"
       rel="noopener noreferrer"
       className={"group flex flex-col justify-between p-8 md:p-10 border border-white/10 rounded-2xl hover:border-primary/40 transition-all duration-500 " + (vis ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8")}
-      style={{ transitionDelay: vis ? index * 120 + "ms" : "0ms" }}
+      style={{ transitionDelay: vis ? (index % 2) * 100 + "ms" : "0ms" }}
     >
       <div>
         <div className="font-display text-5xl leading-none text-primary/20 font-bold mb-4 select-none" aria-hidden="true">&ldquo;</div>

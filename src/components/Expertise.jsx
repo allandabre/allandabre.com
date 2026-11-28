@@ -96,7 +96,7 @@ function SkillCategory({ heading, skills, index }) {
       className={`bg-white p-6 md:p-8 rounded-2xl border border-border-light hover:border-primary/30 hover-card transition-all duration-700 ${
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
       }`}
-      style={{ transitionDelay: `${index * 120}ms` }}
+      style={{ transitionDelay: `${(index % 2) * 120}ms` }}
     >
       <h3 className="font-display text-lg font-semibold tracking-tight mb-6 text-text">{heading}</h3>
       <div className="flex flex-col gap-5">

@@ -24,7 +24,7 @@ function PublicationCard({ pub, index }) {
       target="_blank"
       rel="noopener noreferrer"
       className={`group flex flex-col bg-white rounded-2xl border border-border-light hover:border-primary/30 hover-card p-6 transition-all duration-700 ${vis ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
-      style={{ transitionDelay: `${index * 100}ms` }}
+      style={{ transitionDelay: `${(index % 2) * 100}ms` }}
     >
       <div className="h-0.5 w-8 bg-primary rounded-full mb-4 group-hover:w-full transition-all duration-500" />
       <div className="flex items-center justify-between mb-3">
